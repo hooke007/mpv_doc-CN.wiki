@@ -1,1 +1,7 @@
-Welcome to the mpv_doc-CN wiki!
+# mpv-lazy 维基
+
+***
+
+### 项目说明
+
+此为公共维基。
